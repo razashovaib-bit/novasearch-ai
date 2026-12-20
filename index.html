@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101426"><link rel="manifest" href="manifest.json">
+<title>NovaSearch AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="spark">✦</span> Nova<span>Search</span><small>AI</small></div><button id="theme" aria-label="Toggle theme">☼</button></header>
+<main>
+<section class="hero"><div class="orb">✦</div><h1>Search beyond <span>ordinary.</span></h1><p>Explore the web, images, videos — or ask AI.</p>
+<div class="search-wrap"><input id="query" type="search" placeholder="Ask anything or search the web…" autocomplete="off"><button id="go" aria-label="Search">➜</button></div>
+<nav class="tabs" aria-label="Search types"><button class="active" data-mode="web">🌐 Web</button><button data-mode="ai">✦ AI Answer</button><button data-mode="images">▧ Images</button><button data-mode="videos">▶ Videos</button></nav>
+<div id="notice" class="notice">Type a question to begin. Web, image and video search open results in Google.</div>
+<section id="ai-result" class="ai-result" hidden><h3>✦ AI answer</h3><p id="answer">AI answer integration needs a secure API backend. This demo can open a web search for your question.</p></section>
+</section>
+<section class="quick"><div><span>✦</span><b>AI-powered</b><small>Answers & ideas</small></div><div><span>⌕</span><b>Smart search</b><small>Find the web</small></div><div><span>▧</span><b>Visual explore</b><small>Images & videos</small></div></section>
+<footer>NovaSearch AI · A fresh way to explore the internet<br><small>Demo build — search results powered by Google links.</small></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
