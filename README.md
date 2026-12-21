@@ -1,20 +1,6 @@
-# NovaSearch AI — mobile-first starter
+# NovaSearch AI with SearXNG (no paid API key)
+Upload/replace the files in your Vercel-connected GitHub repository, including the root `api` folder. Redeploy in Vercel. No SERPER_API_KEY environment variable is required.
 
-## What works
-- Responsive mobile-first search homepage
-- Web search opens Google results
-- Image search opens Google Images
-- Video search opens YouTube
-- Light/dark toggle
-- Installable PWA shell and basic offline cache
+The serverless route tries several community-run SearXNG instances, then renders returned results within NovaSearch. This is a zero-paid-search-API-key demo approach, not guaranteed stable infrastructure. Public instances may disable JSON, block requests, rate limit, or disappear. Official SearXNG docs note that JSON format must be enabled on an instance: https://docs.searxng.org/dev/search_api
 
-## AI/API status
-The AI tab is a placeholder. To provide real AI answers and integrated web results, create a backend/serverless function and connect a provider API. **Never put secret API keys in `app.js` or other public frontend files.**
-
-## Open on phone
-1. Extract this ZIP.
-2. Upload the folder to a static host such as GitHub Pages, Netlify, or Vercel.
-3. Open the hosted HTTPS website in Chrome on Android.
-4. Chrome menu → Install app / Add to Home screen.
-
-This is a web app (PWA), not a native Android APK yet. A native Android wrapper can be added after the website and backend are ready.
+For dependable service, host your own SearXNG instance (server costs may apply). Images/video category results vary depending on each instance's configured engines.
